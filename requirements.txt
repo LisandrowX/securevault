@@ -1,0 +1,3 @@
+cryptography==41.0.7
+flet==0.24.1
+pyperclip==1.8.2
